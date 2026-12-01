@@ -3,32 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cadastro — Isidoro Donuts Vegano</title>
+    <meta name="description" content="Inscreva-se na oficina de donuts veganos do Isidoro e escolha a data, o turno e o plano que prefere.">
 </head>
 <body>
-
-    <h1>Loja Isidoro Donuts Vegano</h1>
-    <p>Venha comer donuts veganos imediatamente sao muito bons!</p>
-
-    <ul>
-        <li>Donuts 100% veganos</li>
-        <li>Livres de crueldade</li>
-        <li> <a href="menu.html">Venha ver nosso menu!</a> </li>
-
-    </ul>
-
-    <h1>Venha experimentar donuts verdes agora!</h1>
-    <img src="DonutsVeganos.png" alt="donut" width="1000"> 
-
-    <h2>Nossos donuts sao realizados sem crueldade aos animais. </h2>
-    <p>
-        Venha coneçher um pouco <a href="sobrenos.html">sobre nós!</a>
-    </p>
-
-    <h2>Venha presenciar o donut verde do dia! </h2>
-    <p>
-        <a href="donutespecial.html">Donut com cobertura Matche ao leite de amêndoas com amendoim</a>
-    </p>
-
+    <a href="#conteudo">Pular para o conteúdo</a>
+    <header>
+        <p>Isidoro Donuts Vegano</p>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="dados.html">Dados</a></li>
+                <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="conteudo">
+        <h1>Inscreva-se na oficina de donuts veganos</h1>
+        <p>Preencha os dados abaixo para reservar uma vaga. As aulas acontecem aos sábados, das 9h às 12h, na loja. Cada participante recebe avental, ingredientes e uma caixa com quatro donuts para levar. As turmas têm no máximo seis pessoas, e os campos obrigatórios são validados pelo navegador antes do envio.</p>
+        <section>
+            <h2>Formulário de inscrição</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Seus dados</legend>
+                    <p>
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" autocomplete="name" required>
+                    </p>
+                    <p>
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </p>
+                    <p>
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" autocomplete="tel" pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}" title="Digite o telefone no formato (11) 91234-5678.">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Data e turno</legend>
+                    <p>
+                        <label for="data">Data da oficina</label>
+                        <input type="date" id="data" name="data" required>
+                    </p>
+                    <fieldset>
+                        <legend>Turno preferido</legend>
+                        <p>
+                            <input type="radio" id="turno-manha" name="turno" value="manha" required>
+                            <label for="turno-manha">Manhã, das 9h às 12h</label>
+                        </p>
+                        <p>
+                            <input type="radio" id="turno-tarde" name="turno" value="tarde" required>
+                            <label for="turno-tarde">Tarde, das 14h às 17h</label>
+                        </p>
+                        <p>
+                            <input type="radio" id="turno-noite" name="turno" value="noite" required>
+                            <label for="turno-noite">Noite, das 18h às 21h</label>
+                        </p>
+                    </fieldset>
+                </fieldset>
+                <fieldset>
+                    <legend>Preferências da oficina</legend>
+                    <p>
+                        <label for="quantidade">Quantidade de donuts</label>
+                        <input type="number" id="quantidade" name="quantidade" min="4" max="24" step="1" value="6" required>
+                    </p>
+                    <p>
+                        <label for="peso">Peso da caixa em quilogramas</label>
+                        <input type="number" id="peso" name="peso" min="0.5" max="5" step="0.1" required>
+                    </p>
+                    <p>
+                        <label for="plano">Plano da oficina</label>
+                        <select id="plano" name="plano" required>
+                            <option value="">Escolha um plano</option>
+                            <option value="individual">Individual</option>
+                            <option value="dupla">Dupla</option>
+                            <option value="familia">Família</option>
+                        </select>
+                    </p>
+                    <fieldset>
+                        <legend>Restrições alimentares</legend>
+                        <p>
+                            <input type="checkbox" id="sem-gluten" name="restricao" value="sem-gluten">
+                            <label for="sem-gluten">Sem glúten</label>
+                        </p>
+                        <p>
+                            <input type="checkbox" id="sem-castanhas" name="restricao" value="sem-castanhas">
+                            <label for="sem-castanhas">Sem castanhas</label>
+                        </p>
+                        <p>
+                            <input type="checkbox" id="sem-acucar" name="restricao" value="sem-acucar">
+                            <label for="sem-acucar">Sem açúcar adicionado</label>
+                        </p>
+                    </fieldset>
+                </fieldset>
+                <fieldset>
+                    <legend>Termos e observações</legend>
+                    <p>
+                        <input type="checkbox" id="termos" name="termos" required>
+                        <label for="termos">Li e aceito os termos da oficina e o uso dos meus dados para contato.</label>
+                    </p>
+                    <p>
+                        <label for="observacoes">Observações</label>
+                        <textarea id="observacoes" name="observacoes" rows="5" cols="40" maxlength="300" aria-describedby="limite-observacoes"></textarea>
+                    </p>
+                    <p id="limite-observacoes">Máximo de 300 caracteres.</p>
+                </fieldset>
+                <p>
+                    <button type="submit">Enviar inscrição</button>
+                    <button type="reset">Limpar formulário</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>2026</p>
+    </footer>
 </body>
 </html>
