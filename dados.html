@@ -3,9 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Dados — Isidoro Donuts Vegano</title>
+    <meta name="description" content="Veja a tabela com os sabores, os preços, as calorias e as datas de lançamento dos donuts do Isidoro.">
 </head>
 <body>
-    
+    <a href="#conteudo">Pular para o conteúdo</a>
+    <header>
+        <p>Isidoro Donuts Vegano</p>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="dados.html" aria-current="page">Dados</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="conteudo">
+        <h1>Os números do nosso cardápio</h1>
+        <p>Esta página reúne os dados do cardápio fixo do Isidoro. Os valores são fictícios e servem para mostrar como a tabela organiza as informações de cada donut.</p>
+        <section>
+            <h2>Preço, calorias e data de lançamento</h2>
+            <p>A tabela mostra os seis donuts que estão no cardápio fixo. A primeira coluna traz o nome do donut e a segunda descreve o sabor. As duas colunas seguintes informam o preço em reais e a quantidade de calorias por unidade. A última coluna indica a data em que o sabor entrou no cardápio. Para comparar, leia a linha inteira: assim você vê o preço e as calorias do mesmo donut.</p>
+            <table>
+                <caption>Donuts do cardápio fixo, com preço, calorias e data de lançamento.</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Donut</th>
+                        <th scope="col">Sabor</th>
+                        <th scope="col">Preço</th>
+                        <th scope="col">Calorias</th>
+                        <th scope="col">Lançamento</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Matcha Supremo</th>
+                        <td>Matcha com pistache</td>
+                        <td>R$ 18,00</td>
+                        <td>320 kcal</td>
+                        <td><time datetime="2026-01-15">15/01/2026</time></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Chá Verde Lima</th>
+                        <td>Chá verde com lima</td>
+                        <td>R$ 16,00</td>
+                        <td>290 kcal</td>
+                        <td><time datetime="2026-02-12">12/02/2026</time></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Espirulina</th>
+                        <td>Espirulina com coco</td>
+                        <td>R$ 17,00</td>
+                        <td>305 kcal</td>
+                        <td><time datetime="2026-03-19">19/03/2026</time></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Chocolate com Castanhas</th>
+                        <td>Chocolate e castanhas</td>
+                        <td>R$ 19,00</td>
+                        <td>350 kcal</td>
+                        <td><time datetime="2026-04-16">16/04/2026</time></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Frutas Vermelhas</th>
+                        <td>Frutas vermelhas</td>
+                        <td>R$ 18,00</td>
+                        <td>310 kcal</td>
+                        <td><time datetime="2026-05-14">14/05/2026</time></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Coco e Baunilha</th>
+                        <td>Coco com baunilha</td>
+                        <td>R$ 16,00</td>
+                        <td>300 kcal</td>
+                        <td><time datetime="2026-06-11">11/06/2026</time></td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="2">Total</th>
+                        <td>R$ 104,00</td>
+                        <td>1.875 kcal</td>
+                        <td>6 donuts</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" colspan="2">Média</th>
+                        <td>R$ 17,33</td>
+                        <td>312,5 kcal</td>
+                        <td>6 lançamentos</td>
+                    </tr>
+                </tfoot>
+            </table>
+            <p>O donut mais caro é o Chocolate com Castanhas, que custa R$ 19,00, enquanto Chá Verde Lima e Coco e Baunilha custam R$ 16,00. A maior quantidade de calorias está no Chocolate com Castanhas, com 350 kcal, e a menor está no Chá Verde Lima, com 290 kcal. A média de calorias dos seis donuts é 312,5 kcal, e a média de preço é R$ 17,33. Os lançamentos acontecem um por mês, entre janeiro e junho de 2026.</p>
+        </section>
+    </main>
+    <footer>
+        <p>2026</p>
+    </footer>
 </body>
 </html>
