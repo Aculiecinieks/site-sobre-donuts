@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato — Isidoro Donuts Vegano</title>
+    <meta name="description" content="Fale com o Isidoro Donuts Vegano por e-mail, telefone ou mensagem e veja nosso endereço e horário de atendimento.">
+</head>
+<body>
+    <a href="#conteudo">Pular para o conteúdo</a>
+    <header>
+        <p>Isidoro Donuts Vegano</p>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="dados.html">Dados</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+                <li><a href="contato.html" aria-current="page">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="conteudo">
+        <h1>Fale com o Isidoro</h1>
+        <p>Tem uma dúvida sobre os sabores, quer encomendar uma caixa ou precisa de informações sobre a oficina? Use um dos contatos abaixo ou envie uma mensagem pelo formulário.</p>
+        <section>
+            <h2>Endereço e contato</h2>
+            <address>
+                <p>Rua do Forno, 25 — Bairro Vila do Matcha</p>
+                <p>Cidade Exemplo — SP, 00000-000</p>
+                <p>E-mail: <a href="mailto:contato@isidoro.example">contato@isidoro.example</a></p>
+                <p>Telefone: <a href="tel:+5511900000000">(11) 90000-0000</a></p>
+            </address>
+            <p><a href="https://www.openstreetmap.org/search?query=S%C3%A3o%20Paulo" target="_blank" rel="noopener noreferrer">Ver o mapa da cidade no OpenStreetMap</a></p>
+        </section>
+        <section>
+            <h2>Horário de atendimento</h2>
+            <dl>
+                <dt>Terça a sexta</dt>
+                <dd>9h às 18h</dd>
+                <dt>Sábado</dt>
+                <dd>9h às 16h</dd>
+                <dt>Domingo</dt>
+                <dd>9h às 14h</dd>
+                <dt>Segunda-feira</dt>
+                <dd>Fechado</dd>
+            </dl>
+        </section>
+        <section>
+            <h2>Envie uma mensagem</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="nome-contato">Nome</label>
+                    <input type="text" id="nome-contato" name="nome" autocomplete="name" required>
+                </p>
+                <p>
+                    <label for="email-contato">E-mail</label>
+                    <input type="email" id="email-contato" name="email" autocomplete="email" required>
+                </p>
+                <p>
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto" required>
+                        <option value="">Escolha um assunto</option>
+                        <option value="pedido">Pedido de donuts</option>
+                        <option value="oficina">Oficina de donuts</option>
+                        <option value="outro">Outro assunto</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" cols="40" required></textarea>
+                </p>
+                <p>
+                    <button type="submit">Enviar mensagem</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>2026</p>
+    </footer>
+</body>
+</html>
